@@ -1,0 +1,16 @@
+# Build intermediates
+/build/app/
+/build/*.log
+/build/*.txt
+/dist/
+__pycache__/
+*.pyc
+
+# Local environments and editor files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
